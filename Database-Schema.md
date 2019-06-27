@@ -12,3 +12,60 @@ ___________
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
+
+### `spots`
+__________
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| name        | string    | not null                       |
+| description | text      | not null                       |
+| host_id     | integer   | not null, indexed, foreign key |
+| price       | float     | not null                       |
+| type        | string    | not null                       |
+| num_rooms   | integer   | not null                       |
+| num_guests  | integer   | not null                       |
+| location_id | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+
+### `bookings`
+______________
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
+| guest_id     | integer   | not null, indexed, foreign key |
+| spot_id      | integer   | not null, indexed, foreign key |
+| is_available | boolean   | not null, default: true        |
+| start_date   | date      | not null                       |
+| end_date     | date      | not null                       |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
+
+
+### `reviews`
+_____________
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| body        | text      | not null                       |
+| rating      | integer   | not null                       |
+| spot_id     | integer   | not null, indexed, foreign key |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
+
+
+### `locations`
+______________
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
+| name         | string    | not null                       |
+| spot_id      | integer   | not null, indexed, foreign key |
+| longitude    | float     | not null                       |
+| latitude     | float     | not null                       |
+| city         | string    | not null                       |
+| neighborhood | string    | not null                       |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
