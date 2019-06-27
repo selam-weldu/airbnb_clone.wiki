@@ -1,5 +1,6 @@
-users
-_____
+`users`
+______
+______
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
