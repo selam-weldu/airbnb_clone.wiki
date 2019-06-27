@@ -59,17 +59,17 @@
         locations: {
             1: {
               spotId: 2,
-              longitude: 45.00.23.54,
-              latitude: 78.34.99.01,
+              longitude: 45.00.54,
+              latitude: 78.34.01,
               city: New York,
-              neigborhood: chelse
+              neigborhood: Chelse
             },
             2: {
               spotId: 3,
               longitude: 45.00.23.54,
               latitude: 78.34.99.01,
               city: San Francisco,
-              neigborhood: chelse
+              neigborhood: Mission
             },
         },
         users: {
@@ -114,6 +114,6 @@
         spots: ["Fill in all required information"]
     }
     session: {
-        currentUserId: 4
+        currentUserId: 2
     }
     ```
