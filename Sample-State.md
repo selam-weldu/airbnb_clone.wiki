@@ -5,7 +5,7 @@
                 id: 1,
                 name: "A Room with a View @ The Funky Loft w Breakfast",
                 type: "Entire House",
-                description: ""Best view you will ever find in New York City!"",
+                description: "Best view you will ever find in New York City!",
                 price: 90,
                 num_guest: 2,
                 num_rooms: 4,
