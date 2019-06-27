@@ -1,11 +1,13 @@
 ```javascript
 {
   entities: {
-    chirps: {
+    spots: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        name: "bluebirds like blueberries",
+        description: "the perfect get away location",
+        
+        hostId: 11,
       },
       2: {
         id: 2,
