@@ -15,7 +15,7 @@
 
 
 ## `spots`
-__________
+
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -33,7 +33,7 @@ __________
 
 
 ## `bookings`
-______________
+
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
@@ -48,7 +48,7 @@ ______________
 
 
 ## `reviews`
-_____________
+
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -61,7 +61,7 @@ _____________
 
 
 ## `locations`
-______________
+
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
