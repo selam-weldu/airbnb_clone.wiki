@@ -13,6 +13,7 @@ ___________
 | updated_at      | datetime  | not null                  |
 
 
+
 ### `spots`
 __________
 | column name | data type | details                        |
@@ -30,6 +31,7 @@ __________
 | updated_at  | datetime  | not null                       |
 
 
+
 ### `bookings`
 ______________
 | column name  | data type | details                        |
@@ -44,6 +46,7 @@ ______________
 | updated_at   | datetime  | not null                       |
 
 
+
 ### `reviews`
 _____________
 | column name | data type | details                        |
@@ -54,6 +57,7 @@ _____________
 | spot_id     | integer   | not null, indexed, foreign key |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
+
 
 
 ### `locations`
