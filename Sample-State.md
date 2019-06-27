@@ -103,7 +103,6 @@
                 authoredReviewId: [1],
                 bookingsId: [2]
             },
-        }
     },
     ui: {
         loading: true/false
@@ -112,8 +111,8 @@
         login: ["Incorrect username/password combination"],
         bookings: ["Dates selected are not available"],
         spots: ["Fill in all required information"]
-    }
+    },
     session: {
         currentUserId: 2
     }
-    ```
+    
