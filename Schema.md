@@ -3,8 +3,6 @@
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
-| first_name      | string    | not null                  |
-| last_name       | string    | not null                  |
 | username        | string    | not null, indexed, unique |
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
@@ -19,14 +17,19 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
-| name        | string    | not null                       |
+| title       | string    | not null                       |
+| type        | string    | not null                       |
 | description | text      | not null                       |
 | host_id     | integer   | not null, indexed, foreign key |
 | price       | float     | not null                       |
 | type        | string    | not null                       |
 | num_rooms   | integer   | not null                       |
+| num_bedrooms| integer   | not null                       |
+| num_beds    | integer   | not null                       |
 | num_guests  | integer   | not null                       |
+| amenities_id| array     | not null                       |
 | location_id | integer   | not null, indexed, foreign key |
+| address     | string    | not null, indexed, unique      |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
@@ -55,8 +58,9 @@
 | body        | text      | not null                       |
 | rating      | integer   | not null                       |
 | spot_id     | integer   | not null, indexed, foreign key |
-| created_at   | datetime  | not null                       |
-| updated_at   | datetime  | not null                       |
+| author_id   | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
 
 
 
@@ -71,5 +75,27 @@
 | latitude     | float     | not null                       |
 | city         | string    | not null                       |
 | neighborhood | string    | not null                       |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
+
+
+## `amenities`
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
+| name         | string    | not null                       |
+| spot_id      | integer   | not null, indexed, foreign key |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
+
+
+## `photos`
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
+| host_id      | integer   | not null, indexed, foreign key |
+| spot_id      | integer   | not null, indexed, foreign key |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
