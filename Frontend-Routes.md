@@ -1,7 +1,7 @@
 ## Frontend Routes
 Components are organized as follows:
 
-* `Root
+* `Root`
   * `App`
     * `NavBar`
     * (Components go here)
