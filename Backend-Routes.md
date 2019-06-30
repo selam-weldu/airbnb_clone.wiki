@@ -19,10 +19,6 @@ _______________
 * `PATCH /api/spots/:spot_id` - `update a spot`
 * `DELETE /api/spots/:spot_id` - `delete a spot`
 
-## `locations`
-* `GET /api/locations` - `fetch all locations`
-* `GET /api/locations/:location_id` - `fetch all spots for that location`
-
 ## `bookings`
 * `GET /api/bookings` - `fetch all bookings for current_user or spot`
 * `POST /api/spots/:spot_id/bookings` - `create a new booking`
@@ -34,3 +30,8 @@ _______________
 * `POST /api/spots/:spot_id/reviews` - `create a new review`
 * `PATCH /api/reviews/:review_id` - `update a review`
 * `DELETE /api/reviews/:review_id` - `delete a review`
+
+## `locations`
+* `GET /api/locations` - `fetch all locations`
+* `GET /api/locations/:location_id` - `fetch all spots for that location`
+
