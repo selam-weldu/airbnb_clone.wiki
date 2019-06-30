@@ -3,14 +3,13 @@
 
 # API Endpoints
 _______________
-_______________
 
 ## `users`
 * `POST /api/users` - `sign up`
 * `GET /api/users/:user_id` - `user profile`
 
 ## `session`
-* `POST /api/session` - `log in`
+* `POST /api/session` - `sign in`
 * `DELETE /api/session` - `log out`
 
 ## `spots`
@@ -22,7 +21,7 @@ _______________
 
 ## `locations`
 * `GET /api/locations` - `fetch all locations`
-* GET /api/locations/:location_id - `fetch all spots for that location`
+* `GET /api/locations/:location_id` - `fetch all spots for that location`
 
 ## `bookings`
 * `GET /api/bookings` - `fetch all bookings for current_user or spot`
