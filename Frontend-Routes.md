@@ -2,7 +2,7 @@
 Components are organized as follows:
 
 * `Root
-** `App`
+  * `App`
 * * * `NavBar`
 * * * (Components go here)
 * * * `Footer`
