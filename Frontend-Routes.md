@@ -17,7 +17,6 @@ The following routes, defined in App, will render components between `NavBar` an
 
 * `/signup`
   * SignupForm
-______________________
 
 * `/users/:userId`
   * UserProfileComponent
