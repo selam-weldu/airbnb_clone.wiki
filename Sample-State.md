@@ -34,7 +34,7 @@
                 reviewsId: [1, 3],
                 bookingsId: [1, 4],
                 rating: 5
-            },
+            }
         },
         bookings: {
             8: {
@@ -86,7 +86,7 @@
               latitude: 78.34.99.01,
               city: San Francisco,
               neigborhood: Mission
-            },
+            }
         },
         features: {      
             1: {
@@ -98,7 +98,8 @@
                 id: 2,
                 name: 'a/c',
                 spot_id: 3
-            },
+            }
+        },
         users: {
             1: {
                 id: 1,
@@ -115,7 +116,7 @@
                 spotsIds: [3],
                 authoredReviewId: [2],
                 bookingsId: [1]
-            },
+            }
     },
     ui: {
         loading: true/false
