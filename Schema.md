@@ -18,22 +18,22 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | title       | string    | not null                       |
-| type        | string    | not null                       |
-| description | text      | not null                       |
+| type        | string    |                                |
+| description | text      |                                |
 | host_id     | integer   | not null, indexed, foreign key |
 | price       | float     | not null                       |
-| type        | string    | not null                       |
-| num_rooms   | integer   | not null                       |
-| num_bedrooms| integer   | not null                       |
-| num_beds    | integer   | not null                       |
-| num_guests  | integer   | not null                       |
+| num_rooms   | integer   |                                |
+| num_bedrooms| integer   |                                |
+| num_beds    | integer   |                                |
+| num_guests  | integer   |                                |
 | amenities_id| array     | not null                       |
 | location_id | integer   | not null, indexed, foreign key |
 | address     | string    | not null, indexed, unique      |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-
+   * host_id foreign key from users table 
+   * location_id foreign key from locations table
 
 ## `bookings`
 
@@ -48,7 +48,8 @@
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
-
+   * guest_id foreign key from users table
+   * spot_id foreign key from spots table
 
 ## `reviews`
 
@@ -62,7 +63,8 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-
+   * author_id foreign key from users table
+   * spot_id foreign key from spots table
 
 ## `locations`
 
@@ -78,6 +80,7 @@
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
+   * spot_id foreign key from spots table
 
 ## `amenities`
 
@@ -89,13 +92,4 @@
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
-
-## `photos`
-
-| column name  | data type | details                        |
-|--------------|-----------|--------------------------------|
-| id           | integer   | not null, primary key          |
-| host_id      | integer   | not null, indexed, foreign key |
-| spot_id      | integer   | not null, indexed, foreign key |
-| created_at   | datetime  | not null                       |
-| updated_at   | datetime  | not null                       |
+  * spot_id foreign key from spots table
