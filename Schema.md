@@ -32,8 +32,8 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-   * host_id foreign key from users table 
-   * location_id foreign key from locations table
+   * `host_id` foreign key from users table 
+   * `location_id` foreign key from locations table
 
 ## `bookings`
 
@@ -48,8 +48,8 @@
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
-   * guest_id foreign key from users table
-   * spot_id foreign key from spots table
+   * `guest_id` foreign key from users table
+   * `spot_id` foreign key from spots table
 
 ## `reviews`
 
@@ -63,8 +63,8 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-   * author_id foreign key from users table
-   * spot_id foreign key from spots table
+   * `author_id` foreign key from users table
+   * `spot_id` foreign key from spots table
 
 ## `locations`
 
@@ -80,7 +80,7 @@
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
-   * spot_id foreign key from spots table
+   * `spot_id` foreign key from spots table
 
 ## `amenities`
 
@@ -92,4 +92,4 @@
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
-  * spot_id foreign key from spots table
+  * `spot_id` foreign key from spots table
