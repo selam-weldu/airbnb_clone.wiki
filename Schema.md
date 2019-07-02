@@ -20,14 +20,14 @@
 | title       | string    | not null                       |
 | type        | string    |                                |
 | description | text      |                                |
-| host_id     | integer   | not null, indexed, foreign key |
+| `host_id`   | integer   | not null, indexed, foreign key |
 | price       | float     | not null                       |
 | num_rooms   | integer   |                                |
 | num_bedrooms| integer   |                                |
 | num_beds    | integer   |                                |
 | num_guests  | integer   |                                |
 | amenities_id| array     | not null                       |
-| location_id | integer   | not null, indexed, foreign key |
+|`location_id`| integer   | not null, indexed, foreign key |
 | address     | string    | not null, indexed, unique      |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
@@ -40,8 +40,8 @@
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
-| guest_id     | integer   | not null, indexed, foreign key |
-| spot_id      | integer   | not null, indexed, foreign key |
+| `guest_id`   | integer   | not null, indexed, foreign key |
+| `spot_id`    | integer   | not null, indexed, foreign key |
 | is_available | boolean   | not null, default: true        |
 | start_date   | date      | not null                       |
 | end_date     | date      | not null                       |
@@ -58,8 +58,8 @@
 | id          | integer   | not null, primary key          |
 | body        | text      | not null                       |
 | rating      | integer   | not null                       |
-| spot_id     | integer   | not null, indexed, foreign key |
-| author_id   | integer   | not null, indexed, foreign key |
+| `spot_id`   | integer   | not null, indexed, foreign key |
+| `author_id` | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
@@ -72,7 +72,7 @@
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
 | name         | string    | not null                       |
-| spot_id      | integer   | not null, indexed, foreign key |
+| `spot_id`    | integer   | not null, indexed, foreign key |
 | longitude    | float     | not null                       |
 | latitude     | float     | not null                       |
 | city         | string    | not null                       |
@@ -88,7 +88,7 @@
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
 | name         | string    | not null                       |
-| spot_id      | integer   | not null, indexed, foreign key |
+| `spot_id`    | integer   | not null, indexed, foreign key |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
