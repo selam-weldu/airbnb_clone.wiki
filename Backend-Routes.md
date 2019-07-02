@@ -26,10 +26,10 @@ _______________
 * `DELETE /api/bookings/:bookings_id` - delete a booking
 
 ## `reviews`
-* `GET /api/reviews` - fetch all review for a spot
+* `GET /api/spots/:spot_id/reviews` - fetch all review for a spot
 * `POST /api/spots/:spot_id/reviews` - create a new review
-* `PATCH /api/reviews/:review_id` - update a review
-* `DELETE /api/reviews/:review_id` - delete a review
+* `PATCH /api/spots/:spot_id/reviews/:review_id` - update a review
+* `DELETE /api/spots/:spot_id/reviews/:review_id` - delete a review
 
 ## `locations`
 * `GET /api/locations` - fetch all locations
