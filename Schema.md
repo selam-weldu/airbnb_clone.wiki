@@ -34,8 +34,8 @@
 | kitchen     | boolean   |                                |
 | location    | string    | not null                       |
 | loc_detail  | string    |                                |
-| lon         | float     | not null                       |
-| lat         | float     | not null                       |
+| longitude   | float     | not null                       |
+| latitude    | float     | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
