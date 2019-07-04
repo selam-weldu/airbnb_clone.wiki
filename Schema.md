@@ -26,17 +26,21 @@
 | num_bedrooms| integer   |                                |
 | num_beds    | integer   |                                |
 | num_guests  | integer   |                                |
-| amenities_id| array     | not null                       |
-|`location_id`| integer   | not null, indexed, foreign key |
-| address     | string    | not null, indexed, unique      |
-| address     | string    | not null, indexed, unique      |
-| address     | string    | not null, indexed, unique      |
-| address     | string    | not null, indexed, unique      |
+| wifi        | boolean   | not null                       |
+| washer      | boolean   | not null                       |
+| dryer       | boolean   | not null                       |
+| elevator    | boolean   | not null                       |
+| parking     | boolean   | not null                       |
+| kitchen     | boolean   | not null                       |
+| location    | string    | not null                       |
+| loc_detail  | string    | not null                       |
+| lon         | float     | not null                       |
+| lat         | float     | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
    * `host_id` foreign key from users table 
-   * `location_id` foreign key from locations table
+
 
 ## `bookings`
 
@@ -54,6 +58,7 @@
    * `guest_id` foreign key from users table
    * `spot_id` foreign key from spots table
 
+
 ## `reviews`
 
 |`column_name`|`data_type`| `details`                      |
@@ -69,30 +74,3 @@
    * `author_id` foreign key from users table
    * `spot_id` foreign key from spots table
 
-## `locations`
-
-|`column_name` |`data_type`| `details`                      |
-|--------------|-----------|--------------------------------|
-| id           | integer   | not null, primary key          |
-| name         | string    | not null                       |
-| `spot_id`    | integer   | not null, indexed, foreign key |
-| longitude    | float     | not null                       |
-| latitude     | float     | not null                       |
-| city         | string    | not null                       |
-| neighborhood | string    | not null                       |
-| created_at   | datetime  | not null                       |
-| updated_at   | datetime  | not null                       |
-
-   * `spot_id` foreign key from spots table
-
-## `amenities`
-
-|`column_name` |`data_type`| `details`                      |
-|--------------|-----------|--------------------------------|
-| id           | integer   | not null, primary key          |
-| name         | string    | not null                       |
-| `spot_id`    | integer   | not null, indexed, foreign key |
-| created_at   | datetime  | not null                       |
-| updated_at   | datetime  | not null                       |
-
-  * `spot_id` foreign key from spots table
