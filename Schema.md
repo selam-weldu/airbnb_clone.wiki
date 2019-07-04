@@ -26,14 +26,14 @@
 | num_bedrooms| integer   |                                |
 | num_beds    | integer   |                                |
 | num_guests  | integer   |                                |
-| wifi        | boolean   | not null                       |
-| washer      | boolean   | not null                       |
-| dryer       | boolean   | not null                       |
-| elevator    | boolean   | not null                       |
-| parking     | boolean   | not null                       |
-| kitchen     | boolean   | not null                       |
+| wifi        | boolean   |                                |
+| washer      | boolean   |                                |
+| dryer       | boolean   |                                |
+| elevator    | boolean   |                                |
+| parking     | boolean   |                                |
+| kitchen     | boolean   |                                |
 | location    | string    | not null                       |
-| loc_detail  | string    | not null                       |
+| loc_detail  | string    |                                |
 | lon         | float     | not null                       |
 | lat         | float     | not null                       |
 | created_at  | datetime  | not null                       |
