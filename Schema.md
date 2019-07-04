@@ -18,20 +18,20 @@
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | title       | string    | not null                       |
+| description | text      | not null                       |
 | type        | string    |                                |
-| description | text      |                                |
 | `host_id`   | integer   | not null, indexed, foreign key |
 | price       | float     | not null                       |
 | num_rooms   | integer   |                                |
 | num_bedrooms| integer   |                                |
 | num_beds    | integer   |                                |
 | num_guests  | integer   |                                |
-| wifi        | boolean   |                                |
-| washer      | boolean   |                                |
-| dryer       | boolean   |                                |
-| elevator    | boolean   |                                |
-| parking     | boolean   |                                |
-| kitchen     | boolean   |                                |
+| wifi        | boolean   | default: true                  |
+| washer      | boolean   | default: true                  |
+| dryer       | boolean   | default: true                  |
+| elevator    | boolean   | default: true                  |
+| parking     | boolean   | default: true                  |
+| kitchen     | boolean   | default: true                  |
 | location    | string    | not null                       |
 | loc_detail  | string    |                                |
 | longitude   | float     | not null                       |
