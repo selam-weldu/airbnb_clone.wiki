@@ -29,6 +29,9 @@
 | amenities_id| array     | not null                       |
 |`location_id`| integer   | not null, indexed, foreign key |
 | address     | string    | not null, indexed, unique      |
+| address     | string    | not null, indexed, unique      |
+| address     | string    | not null, indexed, unique      |
+| address     | string    | not null, indexed, unique      |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
